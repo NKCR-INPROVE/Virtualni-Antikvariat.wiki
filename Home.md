@@ -17,26 +17,30 @@ Před instalací aplikace Kramerius je třeba nainstalovat následující systé
 ### Sprava ukolu
 
 ## Registrace uzivatelu
+Formular registrace
 ![](img/registrace1.png) 
 
-
+Vyber typu uzivateli
 ![](img/registrace2.png) 
 
-
+Uzivatelske jmeno jiz existuje
 ![](img/registrace3.png) 
 
-
+Prihlaseni aktivovanych uzivatelu 
 ![](img/login.png) 
 
 
 ## Hledani 
 
+Hledani ve Virtualnim Antikvariatu
 ![](img/hledani1.png) 
 
+Hledani v VDK
 ![](img/vdk1.png) 
 
 ## Nabidky 
 
+Administrace nabidek
 ![](img/nabidky1.png) 
 
 ## Poptavky 
