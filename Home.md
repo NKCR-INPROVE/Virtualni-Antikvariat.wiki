@@ -12,7 +12,9 @@ Před instalací aplikace Kramerius je třeba nainstalovat následující systé
 
 ## Administrace 
 ### Sprava uzivatelu 
-[[/img/admin-uzivatelu.png | Administrace]]()
+![[/img/admin-uzivatelu.png | Administrace]]() 
+
+
 ### Sprava ukolu
 
 ## Registrace uzivatelu
